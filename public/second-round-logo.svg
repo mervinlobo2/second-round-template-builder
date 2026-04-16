@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 100">
+  <!-- Black background -->
+  <rect width="520" height="100" fill="#0a0a0a"/>
+
+  <!-- Icon group, centered vertically at y=50 -->
+  <g transform="translate(22, 50)">
+    <!-- Outer grey arc / ellipse (large, tilted) -->
+    <ellipse cx="38" cy="0" rx="36" ry="22"
+      stroke="#6b7280" stroke-width="7" fill="none"
+      transform="rotate(-8 38 0)"/>
+    <!-- Inner blue filled ellipse (smaller, same tilt) -->
+    <ellipse cx="30" cy="0" rx="24" ry="13"
+      stroke="#1e3a8a" stroke-width="6.5" fill="none"
+      transform="rotate(-8 30 0)"/>
+    <!-- Vertical bar (grey) -->
+    <rect x="54" y="-28" width="7.5" height="56" rx="3.5" fill="#6b7280"/>
+  </g>
+
+  <!-- "SECOND" — navy/steel blue -->
+  <text x="108" y="64"
+    font-family="'Arial Black', 'Arial Bold', Arial, Helvetica, sans-serif"
+    font-size="42" font-weight="900" letter-spacing="2"
+    fill="#2d5fa6">SECOND</text>
+
+  <!-- "ROUND" — dark grey -->
+  <text x="318" y="64"
+    font-family="'Arial Black', 'Arial Bold', Arial, Helvetica, sans-serif"
+    font-size="42" font-weight="900" letter-spacing="2"
+    fill="#4b5563">ROUND</text>
+</svg>
